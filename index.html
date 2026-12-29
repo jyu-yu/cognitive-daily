@@ -1376,6 +1376,48 @@
       display: none;
     }
   }
+
+
+  /* Hardened responsive media containment for all AI imports */
+  .center-card {
+    overflow-x: hidden;
+  }
+  .article-body {
+    min-width: 0;
+    overflow-wrap: break-word;
+  }
+  .article-body figure,
+  .article-body .article-fig {
+    max-width: 100% !important;
+    width: 100%;
+    margin: 26px auto !important;
+    padding: 12px;
+    background: var(--bg-sidebar);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    text-align: center;
+    overflow: hidden;
+    box-sizing: border-box;
+  }
+  .article-body img,
+  .article-body svg,
+  .article-body video {
+    display: block !important;
+    max-width: 100% !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 0 auto !important;
+    border-radius: 8px;
+    box-sizing: border-box;
+  }
+  .article-body figcaption {
+    margin-top: 10px;
+    font-size: 13.5px;
+    line-height: 1.65;
+    color: var(--ink-secondary);
+    text-align: center;
+  }
+
 </style>
 </head>
 <body>
